@@ -3,6 +3,8 @@ from policy import policies
 
 a,b=cfg['start'],cfg['end']
 p=policies()
+assert p.tax.eq(p.tax_id.notna()).all()
+assert p.ets.eq(p.ets_id.notna() | p.ets_2_id.notna()).all()
 assert p.groupby('jurisdiction').year.max().min()>=b
 s=p.melt(['jurisdiction','year'],['tax_id','ets_id','ets_2_id'],value_name='scheme').dropna().drop_duplicates()
 eu=set(s.loc[s.scheme=='eu_ets','jurisdiction'])

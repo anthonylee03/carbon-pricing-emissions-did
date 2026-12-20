@@ -23,3 +23,17 @@ WCPD v2025.0.0 by Dolphin & Xiahou (citation in README). The release LICENSE and
 - [owid-co2-codebook.csv](https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-codebook.csv) · 2026-12-20 · CC BY 4.0 · `4cc6aa95fb0cae185227c4729b896540230d6773fdc34f154f3f2f9ce955d496`
 
 - [owid-co2-data.csv](https://owid-public.owid.io/data/co2/owid-co2-data.csv) · 2026-12-20 · CC BY 4.0 · `377bd643aeeefe1eebf4913a81babf588fc8bd66d5c806905b32d94ee9334697`
+
+## WCPD column audit
+
+| Fields | Use |
+|---|---|
+| jurisdiction, year, ipcc_code, Product | Territory, year, sector, fuel. The national directory identifies the jurisdiction level. |
+| tax, ets | Binary coverage indicators. Check against scheme IDs before aggregation. |
+| tax_id, ets_id, ets_2_id | Scheme identifiers. The second ETS identifier is empty in this national extract. |
+| tax_rate_excl_ex_clcu, tax_ex_rate, tax_rate_incl_ex_clcu, tax_curr_code | Rate and currency fields, unused for timing. |
+| ets_price, ets_curr_code, ets_2_price, ets_2_curr_code | Price and currency fields, unused for timing. |
+
+The auxiliary scheme_description.csv includes implementation_year with gaps. The analysis uses annual coverage consistently. A first absent year appears for Australia (2015), Germany (2022), Kazakhstan (2016) and Ukraine (2015). These flags may reflect reporting gaps. The last year gives no evidence about subsequent resumption.
+
+The sample starts from WCPD national jurisdictions. OWID-only entities cannot safely be classified as unexposed. Kosovo, Western Sahara and Puerto Rico lacked a matching nonmissing OWID ISO in the country pool. The territorial correspondence of West Bank and Gaza was left unresolved. Keep the checked mapping fixed when refreshing sources.
