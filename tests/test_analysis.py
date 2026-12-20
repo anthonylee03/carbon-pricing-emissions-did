@@ -41,3 +41,12 @@ def test_dynamic():
 if __name__=='__main__':
     d=synthetic()
     pd.DataFrame([dict(model=name,target=np.log(.95),estimate=f(d)['att'],error=f(d)['att']-np.log(.95)) for name,f in [('Group-time',did),('TWFE',twfe)]]).to_csv('outputs/tables/simulation.csv',index=False)
+
+def test_population_decomposition():
+    from src.explore import decomposition
+    d=synthetic()
+    d['population']=np.exp(12+.01*(d.year-2000)+np.log(.95)*d.treated)
+    d['total']=d.y+np.log(d.population)-np.log(1e6)
+    tab=decomposition(d).set_index('outcome')
+    assert abs(tab.loc['log_population','att']-np.log(.95))<1e-6
+    assert abs(tab.loc['total','identity_residual'])<1e-6

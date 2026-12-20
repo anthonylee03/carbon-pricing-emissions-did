@@ -37,6 +37,7 @@ save(1,'First recorded national carbon pricing','First sector or fuel covered by
 fig,ax=start(5.6)
 e=pd.read_csv(T/'events.csv')
 ax.axvspan(-5.5,-.5,color='#e1eff5')
+ax.text(-3,.16,"Pre-adoption",ha="center",weight="bold",color=ink)
 ax.axhline(0,color=ink,lw=.9)
 ax.axvline(-.5,color=ink,ls=':',lw=1)
 ax.errorbar(e.event,e.att,yerr=e.se*1.96,fmt='o-',capsize=3,color=blue)
@@ -63,7 +64,9 @@ fig,ax=start(13)
 s=r[~r.spec.str.startswith('Shuffle')]
 forest(s,s.spec)
 ax.axvline(base.att,color=red,ls=':',lw=1)
-save(4,'Sensitivity to design choices','Dotted line marks the baseline. Right columns give the estimate and adopters / clusters. Drop labels use ISO codes.')
+drops=s[s.spec.str.startswith("Drop ")]
+assert len(drops)==d[d.g>0].iso.nunique()
+save(4,"Sensitivity to design choices",f"Leave-one-out range {drops.att.min():.3f} to {drops.att.max():.3f}. Right columns show estimates and adopters / clusters.")
 
 fig,ax=start()
 z=r[r.spec.str.startswith('Shuffle')].att
@@ -72,3 +75,16 @@ ax.axvline(base.att,color=red,lw=2,label=f'Observed estimate  {base.att:.3f}')
 ax.legend(frameon=False)
 ax.set(xlabel='Group-time estimate in log points',ylabel='Number of assignments')
 save(5,'Random reassignment of adoption years',f'{len(z)} permutations preserve cohort sizes and reassign never-adopter status. The comparison is descriptive.')
+
+fig,ax=start(5.5)
+pop=d.pivot(index='iso',columns='year',values='population').dropna()
+groups=d.groupby('iso').g.first().reindex(pop.index)
+for mask,label,color in [(groups>0,'Adopters',blue),(groups==0,'Never adopters',red)]:
+    sub=pop.loc[mask]
+    idx=100*np.exp(np.log(sub.div(sub.iloc[:,0],axis=0)).mean())
+    ax.plot(idx.index,idx,lw=2.5,color=color,label=f'{label} ({len(sub)})')
+ax.set(xlabel='Calendar year',ylabel='Population index (1990 = 100)')
+ax.grid(axis='y',alpha=.2)
+ax.legend(frameon=False)
+d=d[d.iso.isin(pop.index)]
+save(6,'Population growth by adoption status','Exploratory • Geometric mean of country indices for complete histories. Groups are fixed across years.')
