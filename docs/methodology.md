@@ -7,3 +7,9 @@ Delete one whole country at a time, recompute means and weights and use the jack
 TWFE residualizes treatment and outcome by alternating country and year demeaning on observed rows. Its sandwich uses country score sums and G/(G−1). With staggered timing, already treated controls and heterogeneous responses can distort TWFE. Differences alone cannot quantify bias.
 
 Identification would require parallel untreated trends, no anticipation or spillovers, stable composition and accurate timing. Selection, overlapping EU exposure, subnational programs, recessions, energy prices and pandemic disruptions can violate these conditions. Adoption remains on after a coverage gap. Absence of national flags does not imply absence of other pricing. The mandatory nature of every scheme remains [확인 필요].
+
+## Sensitivity specifications
+
+Within each cell regress changes in the outcome on log GDP per capita changes among controls with an intercept. Subtract the fitted change at the treated mean income change. This requires comparable linear slopes and common support. Income may itself respond to treatment and missing GDP shifts composition. Total emissions and intensity replace the outcome on available pairs. Crisis omissions remove years from both endpoints, losing cohorts with omitted baselines. EU exclusions drop countries ever reporting eu_ets. Each leave-out drops one adopter entirely.
+
+Advance adoption by three, four or five years, using a new baseline and ending just before actual adoption. Early cohorts without that baseline drop out. Shuffle the entire timing vector, including zeros, over countries 500 times. This preserves cohort counts. Exchangeability is implausible with selected policies, so the distribution is descriptive. In tables obs counts contributing treated post pairs for group-time estimates and all rows for TWFE. On leads it counts treated-country pairs at that horizon.
