@@ -4,7 +4,7 @@ Download only via src/00_download_data.py. Access dates use the workspace UTC cl
 
 OWID codebook (https://github.com/owid/co2-data/blob/master/owid-co2-codebook.csv) defines co2_per_capita in tonnes per person from fossil fuels and industry, co2 in million tonnes and co2_per_gdp in kg per 2011 international dollar, excluding land-use change. Population counts people. GDP uses inflation and purchasing-power adjusted 2011 international dollars. Use positive values for logs.
 
-WCPD v2025.0.0 by Dolphin & Xiahou (citation in README). The release LICENSE and README disagree. CC0 is unsupported [확인 필요]. No raw redistribution. The 201 national jurisdiction files under _dataset/data/CO2/national span 1989–2022. Jurisdiction is territorial and does not guarantee sovereignty. Sector and fuel flags measure coverage, not legal status or stringency. There is no direct termination or mandatory flag. Missing scheme metadata and short spells may affect timing. EU exposure is read from eu_ets. No dashboard inputs.
+WCPD v2025.0.0 by Dolphin & Xiahou (citation in README). The release LICENSE and README disagree. 논문 본문 기준 CC0, 공식 릴리스 표기와 불일치 [확인 필요] (paper designation supplied by the researcher). No raw redistribution. The 201 national jurisdiction files under _dataset/data/CO2/national span 1989–2022. Jurisdiction is territorial and does not guarantee sovereignty. Sector and fuel flags measure coverage, not legal status or stringency. There is no direct termination or mandatory flag. Missing scheme metadata and short spells may affect timing. EU exposure is read from eu_ets. No dashboard inputs.
 
 ## Snapshot
 

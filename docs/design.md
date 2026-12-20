@@ -19,3 +19,13 @@ In a noiseless staggered panel with additive country and year effects and a 5% r
 
 ## Deviations
 Before any estimation, the unavailable World Bank workbook (about page HTTP 404) prompted a switch to WCPD v2025.0.0 by request. National files span 1989–2022, shortening the 1990–2025 OWID window to 1990–2022. First observed coverage proxies implementation. A loss of coverage flags possible interruptions only. No outcome estimates informed this change.
+
+### 2026-12-20 UTC — post-hoc, added after seeing main results
+
+All additions below are exploratory. The primary estimator, sample, weights and recovery tolerance remain unchanged.
+
+- Report leads separately, annotate Fig2 and put the joint rejection first in both summaries because the groups diverged before recorded adoption.
+- Fit separate cohort linear trends with a post indicator and check sensitivity to a fixed relative drift because long horizons can amplify small differences. Check HonestDiD availability before adding pre-trend extrapolation.
+- Compare log population, per-person and total contrasts, plot Fig6 and test the log identity because the total contrast was larger.
+- Tabulate adopter histories and flag outer deciles of pre-period levels and growth. Check Fig4 against every omission to assess composition and influence.
+- Audit data tracking and clarify conflicting terms to limit redistribution. Check synthetic recovery and rerun in a clean environment to guard against changes to the primary results.
