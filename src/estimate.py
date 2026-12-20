@@ -1,4 +1,7 @@
-from common import *
+if __package__:
+    from .common import *
+else:
+    from common import *
 from scipy.stats import chi2
 
 def summary(att,se,n,nt,obs):
