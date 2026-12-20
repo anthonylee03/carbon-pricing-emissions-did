@@ -1,0 +1,38 @@
+jurisdiction,scheme,min,max,nunique
+Argentina,arg_tax,2018,2022,5
+Australia,aus_tax,2012,2014,3
+Austria,aut_ets,2022,2022,1
+Chile,chl_tax,2017,2022,6
+China,chn_ets,2021,2022,2
+Colombia,col_tax,2017,2022,6
+Denmark,dnk_tax,1992,2022,31
+Estonia,est_tax,2000,2022,23
+Finland,fin_tax,1990,2022,33
+France,fra_tax,2014,2022,9
+Germany,deu_ets,2021,2021,1
+Iceland,isl_tax,2010,2022,13
+Ireland,irl_tax,2010,2022,13
+Japan,jpn_tax,2012,2022,11
+Kazakhstan,kaz_ets,2013,2022,8
+"Korea, Rep.",kor_ets,2015,2022,8
+Latvia,lva_tax,2004,2022,19
+Liechtenstein,lie_tax,2008,2022,15
+Luxembourg,lux_tax,2021,2022,2
+Mexico,mex_ets,2021,2022,2
+Mexico,mex_tax,2014,2022,9
+Montenegro,mne_ets,2020,2022,3
+Netherlands,nld_tax,2021,2022,2
+Netherlands,nld_tax_II,2022,2022,1
+New Zealand,nzl_ets,2008,2022,15
+Norway,nor_tax_I,1991,2022,32
+Poland,pol_tax,1990,2022,33
+Portugal,prt_tax,2015,2022,8
+Singapore,sgp_tax,2019,2022,4
+Slovenia,slo_tax,1996,2022,27
+South Africa,zaf_tax,2019,2022,4
+Sweden,swe_tax,1991,2022,32
+Switzerland,che_ets,2008,2022,15
+Switzerland,che_tax,2008,2022,15
+Ukraine,ukr_tax,2011,2022,10
+United Kingdom,gbr_ets,2021,2022,2
+United Kingdom,gbr_tax,2013,2022,10
