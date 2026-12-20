@@ -1,0 +1,58 @@
+{
+  "repository.html": {
+    "url": "https://github.com/g-dolphin/WorldCarbonPricingDatabase",
+    "accessed": "2026-12-20",
+    "license": "Repository metadata [\ud655\uc778 \ud544\uc694]",
+    "sha256": "e4fe0a2c839e1b2bcff3af2f38423913b4638b1fc13d3fb65fd2837ff58d9f48",
+    "script": "00_download_data.py"
+  },
+  "releases.json": {
+    "url": "https://api.github.com/repos/g-dolphin/WorldCarbonPricingDatabase/releases",
+    "accessed": "2026-12-20",
+    "license": "Repository metadata [\ud655\uc778 \ud544\uc694]",
+    "sha256": "98c4bf063a3dea72f101ead8b04d8d4bb5b99bdffaa75612b4d05a4d8a6b26f3",
+    "script": "00_download_data.py"
+  },
+  "tree.json": {
+    "url": "https://api.github.com/repos/g-dolphin/WorldCarbonPricingDatabase/git/trees/v2025.0.0?recursive=1",
+    "accessed": "2026-12-20",
+    "license": "Repository metadata [\ud655\uc778 \ud544\uc694]",
+    "sha256": "d96ce60a811e77383d9583b5781e13b9399a1c6e1ae704e5fefc18d92cf6b38e",
+    "script": "00_download_data.py"
+  },
+  "LICENSE": {
+    "url": "https://raw.githubusercontent.com/g-dolphin/WorldCarbonPricingDatabase/v2025.0.0/LICENSE",
+    "accessed": "2026-12-20",
+    "license": "Repository metadata [\ud655\uc778 \ud544\uc694]",
+    "sha256": "f063c65d8051d8c22a523d1e14e53aa12eef85626d9c189d8efe711c9671c20d",
+    "script": "00_download_data.py"
+  },
+  "README.md": {
+    "url": "https://raw.githubusercontent.com/g-dolphin/WorldCarbonPricingDatabase/v2025.0.0/README.md",
+    "accessed": "2026-12-20",
+    "license": "Repository metadata [\ud655\uc778 \ud544\uc694]",
+    "sha256": "10d001cccefda097b19042e013e36774dc26f29d53391d1090783902c1fa7768",
+    "script": "00_download_data.py"
+  },
+  "wcpd.zip": {
+    "url": "https://api.github.com/repos/g-dolphin/WorldCarbonPricingDatabase/zipball/v2025.0.0",
+    "accessed": "2026-12-20",
+    "license": "LICENSE CC BY-NC-SA 4.0 / README CC BY-NC-ND 4.0 [\ud655\uc778 \ud544\uc694]",
+    "sha256": "190b800f2ae18edbe5a22744ef150cba54e977b58f08d9e1cf58422c8ec9c426",
+    "script": "00_download_data.py"
+  },
+  "owid-co2-codebook.csv": {
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-codebook.csv",
+    "accessed": "2026-12-20",
+    "license": "CC BY 4.0",
+    "sha256": "4cc6aa95fb0cae185227c4729b896540230d6773fdc34f154f3f2f9ce955d496",
+    "script": "00_download_data.py"
+  },
+  "owid-co2-data.csv": {
+    "url": "https://owid-public.owid.io/data/co2/owid-co2-data.csv",
+    "accessed": "2026-12-20",
+    "license": "CC BY 4.0",
+    "sha256": "377bd643aeeefe1eebf4913a81babf588fc8bd66d5c806905b32d94ee9334697",
+    "script": "00_download_data.py"
+  }
+}

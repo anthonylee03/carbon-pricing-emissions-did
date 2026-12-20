@@ -1,0 +1,6 @@
+start: 1990
+end: 2022
+population: 1000000
+coverage: 0.80
+seed: 31415
+draws: 500
