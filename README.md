@@ -2,7 +2,7 @@
 
 ## Research question and findings
 
-**The joint test rejects parallel pre-trends (p = 0.000263).** Per-capita CO2 emissions were already declining in adopting countries relative to controls before adoption. Under the baseline difference-in-differences model, adoption was associated with 19.0% lower relative emissions per person (ATT −0.211 log points, 95% CI −0.303 to −0.119). Both post-hoc, exploratory trend adjustments (+0.056 and +0.038) have 95% confidence intervals that include zero. The intervals are wide enough to allow meaningful decreases or increases, so they do not establish that carbon pricing had no effect. These associations cannot be interpreted as causal effects.
+The joint test rejects parallel pre-trends (p = 0.000263). Per-capita CO2 emissions were already declining in adopting countries relative to controls before adoption. Under the baseline difference-in-differences model, adoption was associated with 19.0% lower relative emissions per person (ATT −0.211 log points, 95% CI −0.303 to −0.119). Both post-hoc, exploratory trend adjustments (+0.056 and +0.038) have 95% confidence intervals that include zero. The intervals are wide enough to allow meaningful decreases or increases, so they do not establish that carbon pricing had no effect. These associations cannot be interpreted as causal effects.
 
 | Model | Log points | Country-clustered 95% interval |
 |---|---:|---:|
