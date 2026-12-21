@@ -1,8 +1,8 @@
 # Emissions were already diverging before adoption
 
-**The joint test rejects parallel pre-trends under this specification. The estimates are associations without a causal interpretation.**
+**The joint test rejects parallel pre-trends (p = 0.000263).** Per-capita CO2 emissions were already declining in adopting countries relative to controls before adoption. Under the baseline difference-in-differences model, adoption was associated with 19.0% lower relative emissions per person (ATT −0.211 log points, 95% CI −0.303 to −0.119). Both post-hoc, exploratory trend adjustments (+0.056 and +0.038) have 95% confidence intervals that include zero. These associations cannot be interpreted as causal effects.
 
-**Question.** Did CO2 per person fall more in countries adopting national carbon pricing than in countries without recorded national adoption? The 1990–2022 panel contains 4,978 observations across 151 countries. Twenty-seven adopters form 17 cohorts. The comparison uses 124 countries with no qualifying coverage during the window.
+**Question.** Did CO2 per person fall more in countries adopting national carbon pricing than in countries without recorded national adoption? The 1990–2022 panel contains 4,978 observations across 151 countries. Twenty-seven adopters form 17 cohorts. The small number of adopters per cohort limits statistical power. The comparison uses 124 countries with no qualifying coverage during the window.
 
 **Magnitude.** Under the specified comparison, first coverage was associated with a pooled change of −0.211 log points (95% interval −0.303 to −0.119) relative to the year before adoption and the contemporaneous control change. Exponentiating gives a 19.0% lower relative geometric mean (11.2% to 26.2% lower). Each of 327 observed treated country-years receives equal weight. This gives long-running schemes greater influence. Under TWFE the association was more negative at −0.310 (−0.416 to −0.204). The 0.099 log-point gap may reflect different comparisons and weights.
 
@@ -12,7 +12,9 @@
 
 **Interpretation.** The negative association is compatible with continuation of pre-existing trends. The design cannot separate adoption from policy selection, concurrent shocks or cross-border changes. Recorded coverage can lapse and does not independently verify legal obligations. Country clustering allows serial dependence within a country while common shocks across countries may still affect inference.
 
-## Exploratory diagnostics added after seeing the main results
+## Post-hoc, exploratory diagnostics
+
+Read the baseline and trend-adjusted estimates as opposite ends of a range across specifications, since fitting trends can absorb part of a gradual response. These endpoints do not bound the true effect. The adjusted intervals are wide enough to allow meaningful decreases or increases.
 
 Relative to −1, the pooled leads at −5 through −2 were +0.100, +0.073, +0.057 and +0.010 log points. Under these comparisons the relative gap narrowed by 0.090 log points in three years. The last lead includes one more adopter. Ten of 25 estimable country slopes were negative even before adoption. Norway and Sweden had one pre-year each. Estonia, Australia and Kazakhstan were in the upper decile of prior mean emissions per person. Estonia, Latvia and Ukraine were in the lower decile of population growth.
 
