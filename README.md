@@ -1,10 +1,5 @@
 # Did Carbon Pricing Reduce Emissions? A Staggered Difference-in-Differences Analysis with Robustness Checks
 
-## Data sources
-[Our World in Data CO2](https://github.com/owid/co2-data) (CC BY 4.0, check underlying provider terms) and [World Carbon Pricing Database](https://github.com/g-dolphin/WorldCarbonPricingDatabase/releases/tag/v2025.0.0). The release LICENSE specifies CC BY-NC-SA 4.0 and its README specifies CC BY-NC-ND 4.0. The paper reports CC0 according to the researcher. This conflicts with the release and requires verification. MIT covers project code only.
-
-Dolphin, G., Xiahou, Q. (2022). World carbon pricing database: sources and methods. Scientific Data 9, 573. https://doi.org/10.1038/s41597-022-01659-x
-
 ## Research question and findings
 
 **The joint pre-trend test rejects parallel pre-trends under this specification (p = 0.000263). The estimates describe associations and cannot be interpreted as causal effects.**
@@ -29,6 +24,15 @@ See the [memo](docs/findings_memo.md), [design and source change](docs/design.md
 The [four leads](outputs/tables/pretrends.csv) declined from +0.100 to +0.010 log points before adoption. Under [cohort-specific linear trends](outputs/tables/trend_sensitivity.csv) the estimate was +0.056 (95% interval −0.060 to +0.172). [Pre-trend extrapolation](outputs/tables/extrapolation.csv) gave +0.038 (−0.084 to +0.160). Neither interval rules out zero.
 
 Under the same weighting, [population](outputs/tables/decomposition.csv) contributed −0.128 log points to the total contrast. See [population indices](outputs/figures/Fig6.png), [adopter histories](outputs/tables/adopters.csv) and [all country omissions](outputs/figures/Fig4.png). Ten of 25 estimable pre-adoption country slopes were negative. Two adopters had only one pre-year.
+
+## Data sources
+[Our World in Data CO2](https://github.com/owid/co2-data) (CC BY 4.0, check underlying provider terms) and [World Carbon Pricing Database](https://github.com/g-dolphin/WorldCarbonPricingDatabase/releases/tag/v2025.0.0). The release LICENSE specifies CC BY-NC-SA 4.0 and its README specifies CC BY-NC-ND 4.0. The paper reports CC0 according to the researcher. This conflicts with the release and requires verification. MIT covers project code only.
+
+Dolphin, G., Xiahou, Q. (2022). World carbon pricing database: sources and methods. Scientific Data 9, 573. https://doi.org/10.1038/s41597-022-01659-x
+
+Raw and processed datasets are excluded from this repository. The download script retrieves the sources and the panel builder reconstructs the analysis data locally.
+
+Rebuild order (00 → 01) — `src/00_download_data.py` → `src/01_build_panel.py`. If downloads fail, restore the files listed in [the manifest](data/raw_manifest.json) to `data/raw/`, verify their SHA-256 hashes and resume at 01.
 
 ## Reproduction
 
