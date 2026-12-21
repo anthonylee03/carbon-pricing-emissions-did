@@ -2,7 +2,7 @@
 
 ## Research question and findings
 
-**The joint test rejects parallel pre-trends (p = 0.000263).** Per-capita CO2 emissions were already declining in adopting countries relative to controls before adoption. Under the baseline difference-in-differences model, adoption was associated with 19.0% lower relative emissions per person (ATT −0.211 log points, 95% CI −0.303 to −0.119). Both post-hoc, exploratory trend adjustments (+0.056 and +0.038) have 95% confidence intervals that include zero. These associations cannot be interpreted as causal effects.
+**The joint test rejects parallel pre-trends (p = 0.000263).** Per-capita CO2 emissions were already declining in adopting countries relative to controls before adoption. Under the baseline difference-in-differences model, adoption was associated with 19.0% lower relative emissions per person (ATT −0.211 log points, 95% CI −0.303 to −0.119). Both post-hoc, exploratory trend adjustments (+0.056 and +0.038) have 95% confidence intervals that include zero. The intervals are wide enough to allow meaningful decreases or increases, so they do not establish that carbon pricing had no effect. These associations cannot be interpreted as causal effects.
 
 | Model | Log points | Country-clustered 95% interval |
 |---|---:|---:|
@@ -19,7 +19,7 @@ See the [memo](docs/findings_memo.md), [design and source change](docs/design.md
 
 ## Post-hoc, exploratory diagnostics
 
-Read the baseline and trend-adjusted estimates as opposite ends of a range across specifications, since fitting trends can absorb part of a gradual response. These endpoints do not bound the true effect. The adjusted intervals are wide enough to allow meaningful decreases or increases.
+Read the baseline and trend-adjusted estimates as opposite ends of a range across specifications, since fitting trends can absorb part of a gradual response. These endpoints do not bound the true effect.
 
 The [four leads](outputs/tables/pretrends.csv) declined from +0.100 to +0.010 log points before adoption. Under [cohort-specific linear trends](outputs/tables/trend_sensitivity.csv) the estimate was +0.056 (95% interval −0.060 to +0.172). [Pre-trend extrapolation](outputs/tables/extrapolation.csv) gave +0.038 (−0.084 to +0.160).
 
